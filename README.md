@@ -100,7 +100,7 @@ Para executar o projeto localmente, é necessário ter instalado:
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/FranciscoRodrigues1/NuBanko.git
+git clone https://github.com/Guilhermejjw/Nubanko.git
 ```
 
 ### 2. Entrar na pasta do projeto
@@ -191,6 +191,6 @@ O projeto foi construído com foco na simplicidade, usabilidade e incentivo à e
 
 ---
 
-**Repositório:** [GitHub — NuBanko](https://github.com/FranciscoRodrigues1/NuBanko)
+**Repositório:** (https://github.com/Guilhermejjw/Nubanko.git)
 
 **Publicação:** a aplicação ainda não possui endereço público de acesso. O repositório será disponibilizado para análise e avaliação da instrutora.
